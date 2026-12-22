@@ -48,6 +48,7 @@ Projects and resources relating to Pixar's [Universal Scene Description](http://
 - [USD Manager](http://www.usdmanager.org/) USD Manager by Dreamworks
 - [holopointer](https://github.com/virokannas/holopointer) Record from a Kinect USB device to USD (MacOS/Swift)
 - [ptc2usd](https://github.com/virokannas/ptc2usd) Pixar PTC and Houdini JSON point cloud to USD converter
+- [BlenderAPI 3D File Format Inspector](https://blenderapi.com/render-glossary/geometry/3d-file-formats) In-browser header reader for USDA (upAxis, metersPerUnit, defaultPrim, time range), USDC (crate version), and USDZ (checks for stored, 64-byte-aligned entries with the root layer first). Files stay on your machine
 
 ## Integrations
 
