@@ -5,7 +5,7 @@ Projects and resources relating to Pixar's [Universal Scene Description](http://
 
 ## Contents
 
-- [USDZ]($USDZ)
+- [USDZ](#usdz)
 - [Reference](#reference)
 - [Tools](#tools)
 - [Integrations](#integrations)
